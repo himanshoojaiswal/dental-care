@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Send a dental appointment enquiry">
+<title>Appointment Enquiry | SmileCare Dental Awareness</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">SmileCare</a>
+  <nav aria-label="Main navigation"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="hygiene.html">Oral Hygiene</a></li>
+    <li><a href="procedures.html">Procedures</a></li>
+    <li><a href="tips.html">Care Tips</a></li>
+    <li><a href="enquiry.html">Enquiry</a></li>
+  </ul></nav>
+</header>
+<main>
+<h1>Appointment enquiry</h1>
+<form id="enquiry">
+  <label for="name">Full name<input id="name" name="name" type="text" autocomplete="name" minlength="3" required></label>
+  <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+  <label for="phone">Mobile number<input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a 10-digit mobile number starting with 6-9" required></label>
+  <label for="date">Preferred date<input id="date" name="date" type="date" required></label>
+  <label for="service">Service
+    <select id="service" name="service" required>
+      <option value="">Select a service</option><option>Check-up and cleaning</option><option>Filling</option>
+      <option>Root canal</option><option>Braces consultation</option>
+    </select></label>
+  <fieldset><legend>Preferred contact</legend>
+    <label><input type="radio" name="contact" value="phone" checked> Phone</label>
+    <label><input type="radio" name="contact" value="email"> Email</label></fieldset>
+  <label for="message">Message<textarea id="message" name="message" rows="4" minlength="10" required></textarea></label>
+  <p><button type="submit">Send enquiry</button></p>
+  <p id="formMsg" role="status"></p>
+</form>
+</main>
+<footer><p>&copy; 2026 SmileCare Dental Awareness. Educational project; not a substitute for professional dental advice.</p></footer>
+</body>
+</html>

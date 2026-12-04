@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #10303a;
+  background: #f7fbfc;
+  font: 16px/1.5 Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+main {
+  max-width: 960px;
+  margin: auto;
+  padding: 24px 16px;
+}
+
+.site-header,
+nav ul,
+.hero,
+.cards,
+.split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.site-header,
+footer {
+  padding: 16px;
+  color: white;
+  background: #10303a;
+}
+
+.logo,
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero,
+.cards,
+.split {
+  margin: 24px 0;
+}
+
+.hero > *,
+.card,
+.split > * {
+  flex: 1 1 240px;
+}
+
+.tipbox,
+.card {
+  padding: 20px;
+  background: white;
+  border: 1px solid #c9dde2;
+}
+
+.tipbox {
+  color: white;
+  background: #10303a;
+}
+
+button,
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  color: white;
+  background: #17a589;
+  border: 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+.btn:hover {
+  background: #0e7a66;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  font: inherit;
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+}
+
+fieldset label {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+fieldset input,
+.chklist input {
+  width: auto;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #c9dde2;
+  text-align: left;
+}
+
+th {
+  color: white;
+  background: #10303a;
+}
+
+.faq .q {
+  width: 100%;
+  margin-top: 8px;
+  color: #10303a;
+  background: white;
+  border: 1px solid #c9dde2;
+  text-align: left;
+}
+
+.faq .ans {
+  display: none;
+  padding: 10px;
+  background: white;
+}
+
+.faq .q.open + .ans {
+  display: block;
+}
+
+footer {
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    justify-content: center;
+  }
+}

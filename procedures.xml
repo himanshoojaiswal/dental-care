@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<procedures>
+  <procedure id="P1">
+    <name>Scaling and Polishing</name>
+    <category>Preventive</category>
+    <duration>30 min</duration>
+    <cost>₹800 - ₹2,000</cost>
+    <description>Removes plaque and tartar from teeth surfaces.</description>
+  </procedure>
+  <procedure id="P2">
+    <name>Dental Filling</name>
+    <category>Restorative</category>
+    <duration>30-45 min</duration>
+    <cost>₹600 - ₹3,000</cost>
+    <description>Repairs a cavity with a tooth-coloured or metal material.</description>
+  </procedure>
+  <procedure id="P3">
+    <name>Root Canal Treatment</name>
+    <category>Endodontic</category>
+    <duration>1-2 visits</duration>
+    <cost>₹3,000 - ₹9,000</cost>
+    <description>Cleans infected pulp inside the tooth and seals it.</description>
+  </procedure>
+  <procedure id="P4">
+    <name>Tooth Extraction</name>
+    <category>Surgical</category>
+    <duration>20-40 min</duration>
+    <cost>₹500 - ₹3,500</cost>
+    <description>Removes a badly damaged or impacted tooth.</description>
+  </procedure>
+  <procedure id="P5">
+    <name>Dental Braces</name>
+    <category>Orthodontic</category>
+    <duration>12-24 months</duration>
+    <cost>₹25,000 - ₹80,000</cost>
+    <description>Gradually aligns crooked teeth and corrects the bite.</description>
+  </procedure>
+</procedures>
